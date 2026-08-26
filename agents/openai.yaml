@@ -1,0 +1,4 @@
+interface:
+  display_name: "Biosci-S"
+  short_description: "Verified multi-source biomedical literature discovery"
+  default_prompt: "Use $biosci-s to run a verified biomedical literature search with real citations and legal full-text links."
